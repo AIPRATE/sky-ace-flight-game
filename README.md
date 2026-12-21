@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261220-1200/AIPRATE/sky-ace-flight-game/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261220-1200/AIPRATE/sky-ace-flight-game/reward.svg)
+
+[make.fun 任务页](https://make.fun/bounty/best-flight-game-20261220-1200)
+
 # Sky Ace — 飞行游戏 ✈️🦄
 
 一个纯前端的竖版飞行射击游戏，为 make.fun 悬赏 "Make the best flight game" 而作。
