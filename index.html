@@ -370,7 +370,7 @@ function update(dt) {
         explode(b.x, b.y, "#ffe9a3", 8);
         shockwave(b.x, b.y, "#fff3b0", e.type === "boss" ? 46 : 30);
         beep(520 + Math.random() * 160, .05, "square", .02, -200);
-        if (e.type === "ace" && e.hp > 0) S.hitstop = Math.max(S.hitstop, .018);
+        if (e.type === "ace" && e.hp > 0) S.hitstop = Math.max(S.hitstop, .025);
         if (e.hp <= 0 && !e.dead) {
           e.dead = true; S.combo++; S.comboTimer = 2.4;
           const gained = e.score + Math.min(200, S.combo * 10);
