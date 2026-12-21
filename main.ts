@@ -6,7 +6,7 @@
  * large Boss plane with spread, radial, summon and charge attacks.
  * The playable page is index.html, which inlines this same logic so it runs
  * with no build step; this file is the TypeScript source of that logic.
- * Tuned after playtest: ace hitstop raised for punchier impact feel.
+ * Tuned after playtest: ace hitstop raised to .025 for punchier impact feel.
  */
 interface Bullet { x: number; y: number; vx: number; vy: number; r: number; dead?: boolean }
 interface Enemy {
