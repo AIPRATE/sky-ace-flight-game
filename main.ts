@@ -7,6 +7,7 @@
  * The playable page is index.html, which inlines this same logic so it runs
  * with no build step; this file is the TypeScript source of that logic.
  * Tuned after playtest: ace hitstop raised to .025 for punchier impact feel.
+ * Boss phase-2 attack cadence tightened after the same playtest.
  */
 interface Bullet { x: number; y: number; vx: number; vy: number; r: number; dead?: boolean }
 interface Enemy {
