@@ -589,7 +589,7 @@ function draw() {
     hg.addColorStop(0, "rgba(255,40,70,0)"); hg.addColorStop(1, `rgba(255,40,70,${S.hurtFlash * .75})`);
     ctx.fillStyle = hg; ctx.fillRect(0, 0, W, H);
   }
-  if (S.hitstop > .03) { ctx.fillStyle = `rgba(255,255,255,${Math.min(.16, S.hitstop)})`; ctx.fillRect(0, 0, W, H); }
+  if (S.hitstop > .03) { ctx.fillStyle = `rgba(255,255,255,${Math.min(.18, S.hitstop)})`; ctx.fillRect(0, 0, W, H); }
 }
 
 /* ---------- main loop (fixed-ish timestep, capped) ---------- */
